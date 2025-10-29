@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escritores Salvadoreños</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #004d40;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 20px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            margin: 20px;
+            width: 300px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 15px;
+        }
+        h2 {
+            color: #00796b;
+        }
+        p {
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Escritores Salvadoreños Destacados</h1>
+        <p>Biografía, prólogos y legado literario</p>
+    </header>
+
+    <div class="container">
+        <!-- Roque Dalton -->
+        <div class="card">
+            <img src="img/Roque.jpeg" alt="Roque Dalton">
+            <div class="card-content">
+                <h2>Roque Dalton (1935 - 1975)</h2>
+                <p><strong>Biografía:</strong> Poeta, ensayista y periodista salvadoreño. Su obra abordó temas políticos y sociales, y fue una de las voces más influyentes de la poesía comprometida en América Latina.</p>
+                <p><strong>Prólogo:</strong> En su libro <em>"Taberna y otros lugares"</em>, Dalton reflexiona sobre la lucha, la injusticia y la esperanza desde una voz colectiva y rebelde.</p>
+                <p><strong>Por qué fue famoso:</strong> Su poesía revolucionaria lo convirtió en símbolo de resistencia cultural y política en El Salvador.</p>
+            </div>
+        </div>
+
+        <!-- Claribel Alegría -->
+        <div class="card">
+            <img src="img/claribel.jpeg" alt="Claribel Alegría">
+            <div class="card-content">
+                <h2>Claribel Alegría (1924 - 2018)</h2>
+                <p><strong>Biografía:</strong> Poeta y narradora nacida en Estelí, Nicaragua, de familia salvadoreña. Fue una de las voces femeninas más reconocidas de la literatura centroamericana.</p>
+                <p><strong>Prólogo:</strong> En <em>"Cenizas de Izalco"</em>, Alegría da voz a los silenciados de la historia salvadoreña, combinando memoria, dolor y esperanza.</p>
+                <p><strong>Por qué fue famosa:</strong> Su escritura feminista y socialmente consciente la posicionó como una figura clave en la literatura latinoamericana contemporánea.</p>
+            </div>
+        </div>
+
+        <!-- Manlio Argueta -->
+        <div class="card">
+            <img src="img/manlio.jpeg" alt="Manlio Argueta">
+            <div class="card-content">
+                <h2>Manlio Argueta (n. 1935)</h2>
+                <p><strong>Biografía:</strong> Escritor, poeta y novelista salvadoreño. Su obra refleja los conflictos sociales y políticos del país durante el siglo XX.</p>
+                <p><strong>Prólogo:</strong> En su novela <em>"Un día en la vida"</em>, Argueta retrata la vida de una mujer campesina en medio de la represión militar, dando voz a los marginados.</p>
+                <p><strong>Por qué fue famoso:</strong> Sus obras son testimonio del sufrimiento y la resistencia del pueblo salvadoreño, y se estudian en toda América Latina.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
